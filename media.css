@@ -1,0 +1,161 @@
+@media (max-width: 1200px) {
+  .main-header .container,
+  .main-section .container {
+    width: 90%;
+  }
+
+  .content-side {
+    padding: 45px 35px 30px;
+  }
+
+  .meal-title {
+    font-size: 34px;
+  }
+
+  .meal-description {
+    font-size: 18px;
+  }
+
+  .tab-btn {
+    font-size: 15px;
+    padding: 14px 6px;
+  }
+}
+
+@media (max-width: 991px) {
+  .recipe-card {
+    grid-template-columns: 1fr;
+  }
+
+  .image-side,
+  .meal-img {
+    min-height: 420px;
+  }
+
+  .content-side {
+    min-height: auto;
+    padding: 38px 30px 28px;
+  }
+
+  .tabs-wrapper {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .tab-btn {
+    width: 45%;
+  }
+}
+
+@media (max-width: 767px) {
+  .main-header .container,
+  .main-section .container {
+    width: 92%;
+  }
+
+  .logo-icon {
+    width: 45px;
+    height: 45px;
+    font-size: 20px;
+  }
+
+  .site-title {
+    font-size: 22px;
+  }
+
+  .site-subtitle {
+    font-size: 13px;
+  }
+
+  .image-side,
+  .meal-img {
+    min-height: 330px;
+  }
+
+  .rating-badge {
+    top: 16px;
+    left: 16px;
+    padding: 9px 13px;
+    font-size: 13px;
+  }
+
+  .meal-info-box {
+    left: 15px;
+    right: 15px;
+    bottom: 15px;
+    padding: 14px 8px;
+  }
+
+  .info-item i {
+    font-size: 20px;
+  }
+
+  .info-item p {
+    font-size: 11px;
+  }
+
+  .info-item h5 {
+    font-size: 12px;
+  }
+
+  .content-side {
+    padding: 28px 18px 24px;
+  }
+
+  .content-side > .d-flex {
+    flex-direction: column;
+  }
+
+  .meal-title {
+    font-size: 26px;
+  }
+
+  .meal-description {
+    font-size: 15px;
+  }
+
+  .action-icons button {
+    width: 46px;
+    height: 46px;
+    font-size: 17px;
+  }
+
+  .warning-box {
+    padding: 15px;
+    margin: 24px 0;
+  }
+
+  .tab-btn {
+    width: 100%;
+    text-align: left;
+    font-size: 14px;
+  }
+
+  .ingredients-list {
+    padding: 22px;
+  }
+
+  .ingredients-list li,
+  .instruction-item p,
+  .tip-item p {
+    font-size: 15px;
+  }
+
+  .instruction-item span {
+    width: 45px;
+    height: 45px;
+    font-size: 19px;
+  }
+
+  .nutrition-card {
+    padding: 15px;
+  }
+
+  .nutrition-card h5 {
+    font-size: 15px;
+  }
+
+  .try-btn {
+    width: 100%;
+  }
+}
